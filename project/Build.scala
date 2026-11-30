@@ -55,6 +55,6 @@ object BuildSettings {
 
     addSbtPlugin("org.beangle.build" % "sbt-beangle-build" % "0.1.11"),
     addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.2"),
-    addSbtPlugin("ch.epfl.scala" % "sbt-version-policy" % "3.3.0")
+    addSbtPlugin("ch.epfl.scala" % "sbt-version-policy" % "3.4.0")
   )
 }
