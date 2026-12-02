@@ -4,7 +4,7 @@ Shared sbt plugin for OpenURP projects. It provides common build settings and a 
 
 ## Requirements
 
-- sbt 2.x (plugin built with sbt 2.0+)
+- sbt 2.1.2 (plugin built with sbt 2.1.2)
 - Scala 3.9.0 (LTS) / JVM 25 (defaults from `Settings.common`)
 - JDK 25 is required: `Settings.common` compiles with `-Xtarget:25` and `--release 25`
 
@@ -13,7 +13,7 @@ Shared sbt plugin for OpenURP projects. It provides common build settings and a 
 In `project/plugin.sbt`:
 
 ```scala
-addSbtPlugin("org.openurp" % "sbt-openurp-parent" % "0.13.0")
+addSbtPlugin("org.openurp" % "sbt-openurp-parent" % "0.13.2")
 ```
 
 ## Usage

@@ -2,6 +2,15 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.13.2] - 2026-12-02
+
+### Changed
+
+- Upgrade sbt to 2.1.2
+- Upgrade `sbt-beangle-build` to 0.1.12 and `sbt-pgp` to 2.4.0
+- Migrate `.exclude` declarations to the sbt 2.1 syntax
+- Bump Beangle dependencies: commons 6.3.9, cdi 0.10.9, security 4.5.6, ems 4.20.24
+
 ## [0.13.0] - 2026-09-21
 
 ### Changed
@@ -86,6 +95,8 @@ All notable changes to this project are documented in this file.
 See git history for 0.10.51 and older releases.
 
 [Unreleased]: https://github.com/openurp/parent/compare/v0.12.0...HEAD
+[0.13.2]: https://github.com/openurp/parent/compare/v0.13.1...v0.13.2
+[0.13.1]: https://github.com/openurp/parent/compare/v0.13.0...v0.13.1
 [0.12.0]: https://github.com/openurp/parent/compare/v0.11.3...v0.12.0
 [0.11.3]: https://github.com/openurp/parent/compare/v0.11.2...v0.11.3
 [0.11.2]: https://github.com/openurp/parent/compare/v0.11.1...v0.11.2

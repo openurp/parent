@@ -53,8 +53,8 @@ object BuildSettings {
     },
     credentials += Credentials(Path.userHome / ".sbt" / "sonatype_central_credentials"),
 
-    addSbtPlugin("org.beangle.build" % "sbt-beangle-build" % "0.1.11"),
-    addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.2"),
+    addSbtPlugin("org.beangle.build" % "sbt-beangle-build" % "0.1.12"),
+    addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.4.0"),
     addSbtPlugin("ch.epfl.scala" % "sbt-version-policy" % "3.4.0")
   )
 }
